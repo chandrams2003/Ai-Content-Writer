@@ -1,0 +1,12 @@
+[build]
+  # The deployable site is the Vite + React app in the frontend folder.
+  base = "AI-Content-Writer/frontend"
+  # Install the frontend's dependencies (including Vite, a devDependency)
+  # from its lockfile before building, so the build works in every environment.
+  command = "npm ci --include=dev && npm run build"
+  # Relative to the base directory.
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 requires Node.js ^20.19.0 or >=22.12.0.
+  NODE_VERSION = "22"
