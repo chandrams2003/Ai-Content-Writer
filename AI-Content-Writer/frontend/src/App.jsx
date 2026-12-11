@@ -26,7 +26,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
 
-const API_URL = "http://localhost:5000/api/content/generate";
+const API_URL = "https://ai-content-writer-q2a5.onrender.com/api/content/generate";
 
 function App() {
   const [topic, setTopic] = useState("");
@@ -79,7 +79,7 @@ function App() {
     setError("");
 
     const response = await fetch(
-      "http://localhost:5000/api/content/rewrite",
+      "https://ai-content-writer-q2a5.onrender.com/api/content/rewrite",
       {
         method: "POST",
         headers: {
@@ -129,8 +129,8 @@ function App() {
       setError("");
 
       const url = currentDocumentId
-        ? `http://localhost:5000/api/documents/${currentDocumentId}`
-        : "http://localhost:5000/api/documents";
+        ? `https://ai-content-writer-q2a5.onrender.com/api/documents/${currentDocumentId}`
+        : "https://ai-content-writer-q2a5.onrender.com/api/documents";
 
       const response = await fetch(url, {
         method: currentDocumentId ? "PUT" : "POST",
@@ -1017,3 +1017,4 @@ function SidebarLinks({ activePage, onNavigate }) {
 }
 
 export default App;
+
