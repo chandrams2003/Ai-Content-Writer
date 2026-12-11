@@ -7,7 +7,7 @@ import {
   FolderOpen,
 } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api/documents";
+const API_URL = "https://ai-content-writer-q2a5.onrender.com/api/documents";
 
 function DocumentLibrary({
   onOpenDocument,
